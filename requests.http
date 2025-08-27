@@ -1,0 +1,19 @@
+GET http://localhost:3000/transactions
+
+###
+
+GET http://localhost:3000/transactions/f719c59e-eeab-4c12-b2df-dc44e6e11b03
+###
+
+GET http://localhost:3000/transactions/summary
+
+###
+
+POST http://localhost:3000/transactions
+Content-Type: application/json
+
+{
+    "title": "Transaction Title",
+    "amount": 500,
+    "type": "credit"
+}
